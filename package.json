@@ -10,7 +10,9 @@
     "build-only": "vite build",
     "verify": "npm run build",
     "type-check": "vue-tsc --build",
-    "format": "prettier --write --experimental-cli src/"
+    "format": "prettier --write --experimental-cli src/",
+    "build:prod": "run-p type-check \"build-only:prod {@}\" --",
+    "build-only:prod": "vite build --mode prod"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
