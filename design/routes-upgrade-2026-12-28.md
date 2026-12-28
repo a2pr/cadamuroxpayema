@@ -136,3 +136,20 @@ SEO stays low on purpose: `is-crawlable` fails because of `noindex`.
 - `firebase.json` changed (new header). It goes out with the normal `firebase deploy`.
 - WhatsApp preview: the generic title/description is expected. The og:image is still the couple photo.
 - `.claude/CLAUDE.md` shows as modified in git. That was the human's edit, not part of this work.
+
+## Production verification (2026-12-28, after the human deploy, commits `13bf42e`, `ed2de9a`)
+Checked against https://cadamuroxpayema.com.br. AI checks were read-only: curl + playwright-cli (Chrome, 390×844), no firebase commands.
+
+| Check | Result |
+|---|---|
+| Deployed bundle matches the local build | Yes, both are `assets/index-URWOtkLp.js` |
+| `/` | 200; home page; title "Cadamuro & Payema". Screenshot is byte-identical to the local one |
+| `/wedding-dinner` | 200; invitation; title "Save the Date". Screenshot is byte-identical to the pre-change `/`. Price toggle opens and closes; all images load |
+| `/xyz/abc` | HTTP 200 (SPA rewrite), redirected to `/` on the client |
+| `/robots.txt` | 200 `text/plain`, `User-agent: * / Disallow: /` |
+| `X-Robots-Tag: noindex, nofollow, noarchive` | Present on HTML, robots.txt and images |
+| `<head>` | Generic title/og, robots `noindex, nofollow, noarchive` |
+| Deleted `couple-placeholder.svg` | No longer served (falls back to index.html) |
+| Browser console | 0 errors, 0 warnings |
+
+Still for the human: open it on a real phone, check the WhatsApp preview, fill in Notion "Results".
