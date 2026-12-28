@@ -38,3 +38,8 @@ __screenshots__/
 # Vite
 *.timestamp-*-*.mjs
 .env
+.firebaserc
+skills-lock.json
+.agents
+.firebase
+.playwright-cli
