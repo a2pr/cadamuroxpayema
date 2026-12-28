@@ -39,7 +39,7 @@ __screenshots__/
 *.timestamp-*-*.mjs
 .env
 .firebaserc
-.skills-lock.json
+skills-lock.json
 .agents
 .firebase
 .playwright-cli

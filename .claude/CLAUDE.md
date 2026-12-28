@@ -1,5 +1,5 @@
 ## Project
-This is a wedding party invitation, the idea is to generate a single page application that can be deliver to less than 15 people 
+This is a wedding party invitation, the idea is to generate a single page application that can be deliver to less than 15 people. This is personal project only access will be those people, it should not crawl by models and other entities, keep it as close to the internet as possible. 
 
 ## Target viewports
 Main concern is to deliver this project to mobile devices, thats the main concern we can use bootstrap 5 as a template for components. Desktop is secondary but if we can leverage boostrap components perfect
