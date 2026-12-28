@@ -85,6 +85,7 @@ All AI phases (1–2) are done. Phase 3 (commit, push, `firebase deploy`, phone 
 | `package.json` | `npm update` within the ranges; added `oxlint` and `vitest`; scripts `lint` and `test:unit` |
 | `public/images/couple-placeholder.svg` | Deleted (unreferenced) |
 | `.gitignore` | Fixed typo `.skills-lock.json` → `skills-lock.json` (the file is now ignored) |
+| `.nvmrc` | New: pins Node `v22.22.2` (the version all checks ran on; within `engines`) |
 | `README.md` | Replaced the Vite template with a short project README |
 
 ### Verification
